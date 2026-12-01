@@ -108,3 +108,5 @@ Protected requests use an Authorization: Bearer <token> header. Administrator en
 - Ask UCUNav requires authentication, limits requests per user, blocks common prompt-injection phrases, and avoids an AI call when campus data does not match the question.
 - Never commit .env files, API keys, passwords, JWT secrets, or production database URLs.
 
+[Visit Admin](https://github.com/jude342/UCUNav-frontend-admin) <br>
+[Visit Mobile](https://github.com/jude342/UCUNav-frontend-mobile)
