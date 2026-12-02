@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3300" height="2200" viewBox="0 0 3300 2200"><rect width="3300" height="2200" fill="#fff"/>
+<text x="55" y="58" font-family="Arial,sans-serif" font-size="38" font-weight="700">UCUNav Database ERD</text><text x="55" y="91" font-family="Arial,sans-serif" font-size="17">Existing MySQL schema | Crow's-foot notation | Black-and-white diagram</text>
+<text x="55" y="128" font-family="Arial,sans-serif" font-size="15" font-weight="700">USER AND ACCOUNT DATA</text><text x="55" y="1018" font-family="Arial,sans-serif" font-size="15" font-weight="700">CAMPUS AND ROUTING DATA</text><text x="55" y="1543" font-family="Arial,sans-serif" font-size="15" font-weight="700">REFERENCE AND CONFIGURATION DATA</text>
+<line x1="1435" y1="438" x2="300" y2="650" stroke="#111" stroke-width="1.8"/>
+<line x1="1420.7408790066845" y1="448.80173451340073" x2="1417.8031397932903" y2="433.0737439133881" stroke="#111" stroke-width="2.2"/>
+<line x1="1412.8768837066784" y1="450.27060412009797" x2="1409.9391444932842" y2="434.54261352008535" stroke="#111" stroke-width="2.2"/>
+<circle cx="324.5749853125197" cy="645.4097824790712" r="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<line x1="316.2138607942091" y1="655.109864787449" x2="313.2761215808146" y2="639.3818741874364" stroke="#111" stroke-width="2.2"/>
+<line x1="1515" y1="438" x2="840" y2="650" stroke="#111" stroke-width="1.8"/>
+<circle cx="1500.689228194812" cy="442.4946424039998" r="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<line x1="1493.5458562734862" y1="453.1234823027667" x2="1488.7515710425532" y2="437.8586590438994" stroke="#111" stroke-width="2.2"/>
+<circle cx="868.6215436103762" cy="641.0107151920004" r="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<line x1="857.1729261662257" y1="644.6064291152003" x2="848.1214513375418" y2="655.8345546678338" stroke="#111" stroke-width="2.2"/>
+<line x1="857.1729261662257" y1="644.6064291152003" x2="845.7243087220752" y2="648.2021430384001" stroke="#111" stroke-width="2.2"/>
+<line x1="857.1729261662257" y1="644.6064291152003" x2="843.3271661066086" y2="640.5697314089664" stroke="#111" stroke-width="2.2"/>
+<line x1="1595" y1="438" x2="1380" y2="650" stroke="#111" stroke-width="1.8"/>
+<circle cx="1584.3191424395516" cy="448.53182233867483" r="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<line x1="1582.8155426465457" y1="461.2494945966972" x2="1571.5815988186262" y2="449.85657986555213" stroke="#111" stroke-width="2.2"/>
+<circle cx="1401.3617151208969" cy="628.9363553226505" r="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<line x1="1392.8170290725382" y1="637.3618131935903" x2="1389.889314938139" y2="651.4837284301027" stroke="#111" stroke-width="2.2"/>
+<line x1="1392.8170290725382" y1="637.3618131935903" x2="1384.2723430241792" y2="645.7872710645302" stroke="#111" stroke-width="2.2"/>
+<line x1="1392.8170290725382" y1="637.3618131935903" x2="1378.6553711102194" y2="640.0908136989576" stroke="#111" stroke-width="2.2"/>
+<line x1="1675" y1="438" x2="1920" y2="650" stroke="#111" stroke-width="1.8"/>
+<line x1="1692.3339112721087" y1="442.4199004525746" x2="1681.8644264012055" y2="454.5190692892316" stroke="#111" stroke-width="2.2"/>
+<line x1="1698.383495690437" y1="447.6546428880262" x2="1687.9140108195338" y2="459.7538117246832" stroke="#111" stroke-width="2.2"/>
+<circle cx="1897.3140584312682" cy="630.3697158670566" r="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<line x1="1906.388435058761" y1="638.221829520234" x2="1920.6975541217053" y2="640.0243587550829" stroke="#111" stroke-width="2.2"/>
+<line x1="1906.388435058761" y1="638.221829520234" x2="1915.4628116862536" y2="646.0739431734113" stroke="#111" stroke-width="2.2"/>
+<line x1="1906.388435058761" y1="638.221829520234" x2="1910.228069250802" y2="652.1235275917397" stroke="#111" stroke-width="2.2"/>
+<line x1="1755" y1="438" x2="2460" y2="650" stroke="#111" stroke-width="1.8"/>
+<line x1="1772.625993832147" y1="434.9464215370942" x2="1768.0184590696128" y2="450.268647987974" stroke="#111" stroke-width="2.2"/>
+<line x1="1780.2871070575868" y1="437.2501889183612" x2="1775.6795722950526" y2="452.572415369241" stroke="#111" stroke-width="2.2"/>
+<circle cx="2431.2708254046006" cy="641.3608723202486" r="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<line x1="2442.7624952427605" y1="644.8165233921492" x2="2456.557932462187" y2="640.6110612386099" stroke="#111" stroke-width="2.2"/>
+<line x1="2442.7624952427605" y1="644.8165233921492" x2="2454.2541650809203" y2="648.2721744640497" stroke="#111" stroke-width="2.2"/>
+<line x1="2442.7624952427605" y1="644.8165233921492" x2="2451.9503976996534" y2="655.9332876894896" stroke="#111" stroke-width="2.2"/>
+<line x1="1835" y1="438" x2="3000" y2="650" stroke="#111" stroke-width="1.8"/>
+<line x1="1852.1737585435274" y1="432.9938020925438" x2="1849.3092134520814" y2="448.73528809034815" stroke="#111" stroke-width="2.2"/>
+<line x1="1860.0445015424295" y1="434.42607463826675" x2="1857.1799564509836" y2="450.16756063607113" stroke="#111" stroke-width="2.2"/>
+<circle cx="2970.4847137541165" cy="644.6289779535389" r="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<line x1="2982.29082825247" y1="646.7773867721232" x2="2995.5292152965458" y2="641.0550525918055" stroke="#111" stroke-width="2.2"/>
+<line x1="2982.29082825247" y1="646.7773867721232" x2="2994.096942750823" y2="648.9257955907077" stroke="#111" stroke-width="2.2"/>
+<line x1="2982.29082825247" y1="646.7773867721232" x2="2992.6646702051003" y2="656.7965385896099" stroke="#111" stroke-width="2.2"/>
+<line x1="785" y1="1190" x2="865" y2="1190" stroke="#111" stroke-width="1.8"/>
+<circle cx="796" cy="1190" r="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<line x1="806" y1="1182" x2="806" y2="1198" stroke="#111" stroke-width="2.2"/>
+<circle cx="839" cy="1190" r="5" fill="#fff" stroke="#111" stroke-width="2"/>
+<line x1="851" y1="1190" x2="863" y2="1182" stroke="#111" stroke-width="2.2"/>
+<line x1="851" y1="1190" x2="863" y2="1190" stroke="#111" stroke-width="2.2"/>
+<line x1="851" y1="1190" x2="863" y2="1198" stroke="#111" stroke-width="2.2"/>
+<rect x="1400" y="150" width="500" height="288" fill="#fff" stroke="#111" stroke-width="2"/><rect x="1400" y="150" width="500" height="42" fill="#eee" stroke="#111" stroke-width="2"/>
+<text x="1416" y="178" font-family="Arial,sans-serif" font-size="19" font-weight="700">USERS</text><line x1="1400" y1="192" x2="1900" y2="192" stroke="#111" stroke-width="1.5"/>
+<text x="1416" y="211" font-family="Arial,sans-serif" font-size="15.5">id : BIGINT UNSIGNED</text>
+<text x="1885" y="211" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[PK]</text>
+<text x="1416" y="234" font-family="Arial,sans-serif" font-size="15.5">full_name : VARCHAR(150)</text>
+<text x="1416" y="257" font-family="Arial,sans-serif" font-size="15.5">identifier : VARCHAR(50)</text>
+<text x="1885" y="257" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[UK]</text>
+<text x="1416" y="280" font-family="Arial,sans-serif" font-size="15.5">email : VARCHAR(150)</text>
+<text x="1885" y="280" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[UK]</text>
+<text x="1416" y="303" font-family="Arial,sans-serif" font-size="15.5">password_hash : VARCHAR(255)</text>
+<text x="1416" y="326" font-family="Arial,sans-serif" font-size="15.5">role : ENUM</text>
+<text x="1416" y="349" font-family="Arial,sans-serif" font-size="15.5">course : VARCHAR(100)</text>
+<text x="1416" y="372" font-family="Arial,sans-serif" font-size="15.5">is_active : TINYINT(1)</text>
+<text x="1416" y="395" font-family="Arial,sans-serif" font-size="15.5">created_at : TIMESTAMP</text>
+<text x="1416" y="418" font-family="Arial,sans-serif" font-size="15.5">updated_at : TIMESTAMP</text>
+<rect x="40" y="650" width="520" height="219" fill="#fff" stroke="#111" stroke-width="2"/><rect x="40" y="650" width="520" height="42" fill="#eee" stroke="#111" stroke-width="2"/>
+<text x="56" y="678" font-family="Arial,sans-serif" font-size="19" font-weight="700">ACCESSIBILITY_PREFERENCES</text><line x1="40" y1="692" x2="560" y2="692" stroke="#111" stroke-width="1.5"/>
+<text x="56" y="711" font-family="Arial,sans-serif" font-size="15.5">id : BIGINT UNSIGNED</text>
+<text x="545" y="711" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[PK]</text>
+<text x="56" y="734" font-family="Arial,sans-serif" font-size="15.5">user_id : BIGINT UNSIGNED</text>
+<text x="545" y="734" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[FK, UK]</text>
+<text x="56" y="757" font-family="Arial,sans-serif" font-size="15.5">prefer_accessible_pathways : TINYINT(1)</text>
+<text x="56" y="780" font-family="Arial,sans-serif" font-size="15.5">avoid_stairs : TINYINT(1)</text>
+<text x="56" y="803" font-family="Arial,sans-serif" font-size="15.5">prefer_ramps : TINYINT(1)</text>
+<text x="56" y="826" font-family="Arial,sans-serif" font-size="15.5">accessible_entrances : TINYINT(1)</text>
+<text x="56" y="849" font-family="Arial,sans-serif" font-size="15.5">updated_at : TIMESTAMP</text>
+<rect x="580" y="650" width="520" height="242" fill="#fff" stroke="#111" stroke-width="2"/><rect x="580" y="650" width="520" height="42" fill="#eee" stroke="#111" stroke-width="2"/>
+<text x="596" y="678" font-family="Arial,sans-serif" font-size="19" font-weight="700">ACTIVITY_LOGS</text><line x1="580" y1="692" x2="1100" y2="692" stroke="#111" stroke-width="1.5"/>
+<text x="596" y="711" font-family="Arial,sans-serif" font-size="15.5">id : BIGINT UNSIGNED</text>
+<text x="1085" y="711" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[PK]</text>
+<text x="596" y="734" font-family="Arial,sans-serif" font-size="15.5">user_id : BIGINT UNSIGNED</text>
+<text x="1085" y="734" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[FK, nullable]</text>
+<text x="596" y="757" font-family="Arial,sans-serif" font-size="15.5">role_at_time : ENUM</text>
+<text x="596" y="780" font-family="Arial,sans-serif" font-size="15.5">action : VARCHAR(100)</text>
+<text x="596" y="803" font-family="Arial,sans-serif" font-size="15.5">target_type : ENUM</text>
+<text x="1085" y="803" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[POLY]</text>
+<text x="596" y="826" font-family="Arial,sans-serif" font-size="15.5">target_id : BIGINT UNSIGNED</text>
+<text x="1085" y="826" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[POLY]</text>
+<text x="596" y="849" font-family="Arial,sans-serif" font-size="15.5">details : TEXT</text>
+<text x="596" y="872" font-family="Arial,sans-serif" font-size="15.5">created_at : TIMESTAMP</text>
+<rect x="1120" y="650" width="520" height="173" fill="#fff" stroke="#111" stroke-width="2"/><rect x="1120" y="650" width="520" height="42" fill="#eee" stroke="#111" stroke-width="2"/>
+<text x="1136" y="678" font-family="Arial,sans-serif" font-size="19" font-weight="700">AI_QUERIES</text><line x1="1120" y1="692" x2="1640" y2="692" stroke="#111" stroke-width="1.5"/>
+<text x="1136" y="711" font-family="Arial,sans-serif" font-size="15.5">id : BIGINT UNSIGNED</text>
+<text x="1625" y="711" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[PK]</text>
+<text x="1136" y="734" font-family="Arial,sans-serif" font-size="15.5">user_id : BIGINT UNSIGNED</text>
+<text x="1625" y="734" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[FK, nullable]</text>
+<text x="1136" y="757" font-family="Arial,sans-serif" font-size="15.5">question : TEXT</text>
+<text x="1136" y="780" font-family="Arial,sans-serif" font-size="15.5">answer : TEXT</text>
+<text x="1136" y="803" font-family="Arial,sans-serif" font-size="15.5">created_at : TIMESTAMP</text>
+<rect x="1660" y="650" width="520" height="173" fill="#fff" stroke="#111" stroke-width="2"/><rect x="1660" y="650" width="520" height="42" fill="#eee" stroke="#111" stroke-width="2"/>
+<text x="1676" y="678" font-family="Arial,sans-serif" font-size="19" font-weight="700">FAVORITES</text><line x1="1660" y1="692" x2="2180" y2="692" stroke="#111" stroke-width="1.5"/>
+<text x="1676" y="711" font-family="Arial,sans-serif" font-size="15.5">id : BIGINT UNSIGNED</text>
+<text x="2165" y="711" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[PK]</text>
+<text x="1676" y="734" font-family="Arial,sans-serif" font-size="15.5">user_id : BIGINT UNSIGNED</text>
+<text x="2165" y="734" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[FK]</text>
+<text x="1676" y="757" font-family="Arial,sans-serif" font-size="15.5">target_type : ENUM</text>
+<text x="2165" y="757" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[POLY]</text>
+<text x="1676" y="780" font-family="Arial,sans-serif" font-size="15.5">target_id : BIGINT UNSIGNED</text>
+<text x="2165" y="780" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[POLY]</text>
+<text x="1676" y="803" font-family="Arial,sans-serif" font-size="15.5">created_at : TIMESTAMP</text>
+<rect x="2200" y="650" width="520" height="219" fill="#fff" stroke="#111" stroke-width="2"/><rect x="2200" y="650" width="520" height="42" fill="#eee" stroke="#111" stroke-width="2"/>
+<text x="2216" y="678" font-family="Arial,sans-serif" font-size="19" font-weight="700">PASSWORD_RESET_TOKENS</text><line x1="2200" y1="692" x2="2720" y2="692" stroke="#111" stroke-width="1.5"/>
+<text x="2216" y="711" font-family="Arial,sans-serif" font-size="15.5">id : BIGINT UNSIGNED</text>
+<text x="2705" y="711" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[PK]</text>
+<text x="2216" y="734" font-family="Arial,sans-serif" font-size="15.5">user_id : BIGINT UNSIGNED</text>
+<text x="2705" y="734" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[FK]</text>
+<text x="2216" y="757" font-family="Arial,sans-serif" font-size="15.5">token_hash : VARCHAR(255)</text>
+<text x="2216" y="780" font-family="Arial,sans-serif" font-size="15.5">expires_at : TIMESTAMP</text>
+<text x="2216" y="803" font-family="Arial,sans-serif" font-size="15.5">used : TINYINT(1)</text>
+<text x="2216" y="826" font-family="Arial,sans-serif" font-size="15.5">created_at : TIMESTAMP</text>
+<text x="2216" y="849" font-family="Arial,sans-serif" font-size="15.5">attempts : INT</text>
+<rect x="2740" y="650" width="520" height="196" fill="#fff" stroke="#111" stroke-width="2"/><rect x="2740" y="650" width="520" height="42" fill="#eee" stroke="#111" stroke-width="2"/>
+<text x="2756" y="678" font-family="Arial,sans-serif" font-size="19" font-weight="700">RECENT_SEARCHES</text><line x1="2740" y1="692" x2="3260" y2="692" stroke="#111" stroke-width="1.5"/>
+<text x="2756" y="711" font-family="Arial,sans-serif" font-size="15.5">id : BIGINT UNSIGNED</text>
+<text x="3245" y="711" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[PK]</text>
+<text x="2756" y="734" font-family="Arial,sans-serif" font-size="15.5">user_id : BIGINT UNSIGNED</text>
+<text x="3245" y="734" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[FK]</text>
+<text x="2756" y="757" font-family="Arial,sans-serif" font-size="15.5">query_text : VARCHAR(200)</text>
+<text x="2756" y="780" font-family="Arial,sans-serif" font-size="15.5">target_type : ENUM</text>
+<text x="3245" y="780" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[POLY]</text>
+<text x="2756" y="803" font-family="Arial,sans-serif" font-size="15.5">target_id : BIGINT UNSIGNED</text>
+<text x="3245" y="803" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[POLY]</text>
+<text x="2756" y="826" font-family="Arial,sans-serif" font-size="15.5">created_at : TIMESTAMP</text>
+<rect x="40" y="1040" width="745" height="357" fill="#fff" stroke="#111" stroke-width="2"/><rect x="40" y="1040" width="745" height="42" fill="#eee" stroke="#111" stroke-width="2"/>
+<text x="56" y="1068" font-family="Arial,sans-serif" font-size="19" font-weight="700">BUILDINGS</text><line x1="40" y1="1082" x2="785" y2="1082" stroke="#111" stroke-width="1.5"/>
+<text x="56" y="1101" font-family="Arial,sans-serif" font-size="15.5">id : BIGINT UNSIGNED</text>
+<text x="770" y="1101" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[PK]</text>
+<text x="56" y="1124" font-family="Arial,sans-serif" font-size="15.5">name : VARCHAR(150)</text>
+<text x="56" y="1147" font-family="Arial,sans-serif" font-size="15.5">category : VARCHAR(50)</text>
+<text x="56" y="1170" font-family="Arial,sans-serif" font-size="15.5">description : TEXT</text>
+<text x="56" y="1193" font-family="Arial,sans-serif" font-size="15.5">latitude : DECIMAL(10,7)</text>
+<text x="56" y="1216" font-family="Arial,sans-serif" font-size="15.5">longitude : DECIMAL(10,7)</text>
+<text x="56" y="1239" font-family="Arial,sans-serif" font-size="15.5">map_x : DECIMAL(38,2)</text>
+<text x="56" y="1262" font-family="Arial,sans-serif" font-size="15.5">map_y : DECIMAL(38,2)</text>
+<text x="56" y="1285" font-family="Arial,sans-serif" font-size="15.5">is_accessible : TINYINT(1)</text>
+<text x="56" y="1308" font-family="Arial,sans-serif" font-size="15.5">accessibility_notes : TEXT</text>
+<text x="56" y="1331" font-family="Arial,sans-serif" font-size="15.5">image_url : VARCHAR(500)</text>
+<text x="56" y="1354" font-family="Arial,sans-serif" font-size="15.5">created_at : TIMESTAMP</text>
+<text x="56" y="1377" font-family="Arial,sans-serif" font-size="15.5">updated_at : TIMESTAMP</text>
+<rect x="865" y="1040" width="745" height="311" fill="#fff" stroke="#111" stroke-width="2"/><rect x="865" y="1040" width="745" height="42" fill="#eee" stroke="#111" stroke-width="2"/>
+<text x="881" y="1068" font-family="Arial,sans-serif" font-size="19" font-weight="700">FACILITIES</text><line x1="865" y1="1082" x2="1610" y2="1082" stroke="#111" stroke-width="1.5"/>
+<text x="881" y="1101" font-family="Arial,sans-serif" font-size="15.5">id : BIGINT UNSIGNED</text>
+<text x="1595" y="1101" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[PK]</text>
+<text x="881" y="1124" font-family="Arial,sans-serif" font-size="15.5">building_id : BIGINT UNSIGNED</text>
+<text x="1595" y="1124" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[FK, nullable]</text>
+<text x="881" y="1147" font-family="Arial,sans-serif" font-size="15.5">name : VARCHAR(150)</text>
+<text x="881" y="1170" font-family="Arial,sans-serif" font-size="15.5">category : ENUM</text>
+<text x="881" y="1193" font-family="Arial,sans-serif" font-size="15.5">description : TEXT</text>
+<text x="881" y="1216" font-family="Arial,sans-serif" font-size="15.5">location_note : VARCHAR(150)</text>
+<text x="881" y="1239" font-family="Arial,sans-serif" font-size="15.5">is_accessible : TINYINT(1)</text>
+<text x="881" y="1262" font-family="Arial,sans-serif" font-size="15.5">accessibility_notes : TEXT</text>
+<text x="881" y="1285" font-family="Arial,sans-serif" font-size="15.5">image_url : VARCHAR(500)</text>
+<text x="881" y="1308" font-family="Arial,sans-serif" font-size="15.5">created_at : TIMESTAMP</text>
+<text x="881" y="1331" font-family="Arial,sans-serif" font-size="15.5">updated_at : TIMESTAMP</text>
+<rect x="1690" y="1040" width="745" height="288" fill="#fff" stroke="#111" stroke-width="2"/><rect x="1690" y="1040" width="745" height="42" fill="#eee" stroke="#111" stroke-width="2"/>
+<text x="1706" y="1068" font-family="Arial,sans-serif" font-size="19" font-weight="700">PATHWAYS</text><line x1="1690" y1="1082" x2="2435" y2="1082" stroke="#111" stroke-width="1.5"/>
+<text x="1706" y="1101" font-family="Arial,sans-serif" font-size="15.5">id : BIGINT UNSIGNED</text>
+<text x="2420" y="1101" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[PK]</text>
+<text x="1706" y="1124" font-family="Arial,sans-serif" font-size="15.5">from_type : ENUM</text>
+<text x="2420" y="1124" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[POLY]</text>
+<text x="1706" y="1147" font-family="Arial,sans-serif" font-size="15.5">from_id : BIGINT UNSIGNED</text>
+<text x="2420" y="1147" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[POLY]</text>
+<text x="1706" y="1170" font-family="Arial,sans-serif" font-size="15.5">to_type : ENUM</text>
+<text x="2420" y="1170" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[POLY]</text>
+<text x="1706" y="1193" font-family="Arial,sans-serif" font-size="15.5">to_id : BIGINT UNSIGNED</text>
+<text x="2420" y="1193" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[POLY]</text>
+<text x="1706" y="1216" font-family="Arial,sans-serif" font-size="15.5">description : TEXT</text>
+<text x="1706" y="1239" font-family="Arial,sans-serif" font-size="15.5">is_accessible : TINYINT(1)</text>
+<text x="1706" y="1262" font-family="Arial,sans-serif" font-size="15.5">status : ENUM</text>
+<text x="1706" y="1285" font-family="Arial,sans-serif" font-size="15.5">created_at : TIMESTAMP</text>
+<text x="1706" y="1308" font-family="Arial,sans-serif" font-size="15.5">updated_at : TIMESTAMP</text>
+<rect x="2515" y="1040" width="745" height="242" fill="#fff" stroke="#111" stroke-width="2"/><rect x="2515" y="1040" width="745" height="42" fill="#eee" stroke="#111" stroke-width="2"/>
+<text x="2531" y="1068" font-family="Arial,sans-serif" font-size="19" font-weight="700">MAP_CALIBRATION</text><line x1="2515" y1="1082" x2="3260" y2="1082" stroke="#111" stroke-width="1.5"/>
+<text x="2531" y="1101" font-family="Arial,sans-serif" font-size="15.5">id : INT</text>
+<text x="3245" y="1101" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[PK, CHECK id=1]</text>
+<text x="2531" y="1124" font-family="Arial,sans-serif" font-size="15.5">ref1_lat / ref1_lon : DECIMAL(10,7)</text>
+<text x="2531" y="1147" font-family="Arial,sans-serif" font-size="15.5">ref1_map_x / ref1_map_y : DECIMAL(38,2)</text>
+<text x="2531" y="1170" font-family="Arial,sans-serif" font-size="15.5">ref2_lat / ref2_lon : DECIMAL(10,7)</text>
+<text x="2531" y="1193" font-family="Arial,sans-serif" font-size="15.5">ref2_map_x / ref2_map_y : DECIMAL(38,2)</text>
+<text x="2531" y="1216" font-family="Arial,sans-serif" font-size="15.5">ref3_lat / ref3_lon : DECIMAL(10,7)</text>
+<text x="2531" y="1239" font-family="Arial,sans-serif" font-size="15.5">ref3_map_x / ref3_map_y : DECIMAL(38,2)</text>
+<text x="2531" y="1262" font-family="Arial,sans-serif" font-size="15.5">updated_at : TIMESTAMP</text>
+<rect x="40" y="1565" width="745" height="219" fill="#fff" stroke="#111" stroke-width="2"/><rect x="40" y="1565" width="745" height="42" fill="#eee" stroke="#111" stroke-width="2"/>
+<text x="56" y="1593" font-family="Arial,sans-serif" font-size="19" font-weight="700">WAYPOINTS</text><line x1="40" y1="1607" x2="785" y2="1607" stroke="#111" stroke-width="1.5"/>
+<text x="56" y="1626" font-family="Arial,sans-serif" font-size="15.5">id : BIGINT UNSIGNED</text>
+<text x="770" y="1626" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[PK]</text>
+<text x="56" y="1649" font-family="Arial,sans-serif" font-size="15.5">name : VARCHAR(150)</text>
+<text x="56" y="1672" font-family="Arial,sans-serif" font-size="15.5">latitude : DECIMAL(10,7)</text>
+<text x="56" y="1695" font-family="Arial,sans-serif" font-size="15.5">longitude : DECIMAL(10,7)</text>
+<text x="56" y="1718" font-family="Arial,sans-serif" font-size="15.5">map_x : DECIMAL(38,2)</text>
+<text x="56" y="1741" font-family="Arial,sans-serif" font-size="15.5">map_y : DECIMAL(38,2)</text>
+<text x="56" y="1764" font-family="Arial,sans-serif" font-size="15.5">created_at : TIMESTAMP</text>
+<rect x="865" y="1565" width="745" height="219" fill="#fff" stroke="#111" stroke-width="2"/><rect x="865" y="1565" width="745" height="42" fill="#eee" stroke="#111" stroke-width="2"/>
+<text x="881" y="1593" font-family="Arial,sans-serif" font-size="19" font-weight="700">ANNOUNCEMENTS</text><line x1="865" y1="1607" x2="1610" y2="1607" stroke="#111" stroke-width="1.5"/>
+<text x="881" y="1626" font-family="Arial,sans-serif" font-size="15.5">id : BIGINT UNSIGNED</text>
+<text x="1595" y="1626" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[PK]</text>
+<text x="881" y="1649" font-family="Arial,sans-serif" font-size="15.5">title : VARCHAR(200)</text>
+<text x="881" y="1672" font-family="Arial,sans-serif" font-size="15.5">description : TEXT</text>
+<text x="881" y="1695" font-family="Arial,sans-serif" font-size="15.5">event_date : DATE</text>
+<text x="881" y="1718" font-family="Arial,sans-serif" font-size="15.5">is_important : TINYINT(1)</text>
+<text x="881" y="1741" font-family="Arial,sans-serif" font-size="15.5">created_at : TIMESTAMP</text>
+<text x="881" y="1764" font-family="Arial,sans-serif" font-size="15.5">updated_at : TIMESTAMP</text>
+<rect x="1690" y="1565" width="745" height="173" fill="#fff" stroke="#111" stroke-width="2"/><rect x="1690" y="1565" width="745" height="42" fill="#eee" stroke="#111" stroke-width="2"/>
+<text x="1706" y="1593" font-family="Arial,sans-serif" font-size="19" font-weight="700">FAQ_ENTRIES</text><line x1="1690" y1="1607" x2="2435" y2="1607" stroke="#111" stroke-width="1.5"/>
+<text x="1706" y="1626" font-family="Arial,sans-serif" font-size="15.5">id : BIGINT UNSIGNED</text>
+<text x="2420" y="1626" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[PK]</text>
+<text x="1706" y="1649" font-family="Arial,sans-serif" font-size="15.5">question : VARCHAR(255)</text>
+<text x="1706" y="1672" font-family="Arial,sans-serif" font-size="15.5">answer : TEXT</text>
+<text x="1706" y="1695" font-family="Arial,sans-serif" font-size="15.5">created_at : TIMESTAMP</text>
+<text x="1706" y="1718" font-family="Arial,sans-serif" font-size="15.5">updated_at : TIMESTAMP</text>
+<rect x="2515" y="1565" width="745" height="127" fill="#fff" stroke="#111" stroke-width="2"/><rect x="2515" y="1565" width="745" height="42" fill="#eee" stroke="#111" stroke-width="2"/>
+<text x="2531" y="1593" font-family="Arial,sans-serif" font-size="19" font-weight="700">SYSTEM_SETTINGS</text><line x1="2515" y1="1607" x2="3260" y2="1607" stroke="#111" stroke-width="1.5"/>
+<text x="2531" y="1626" font-family="Arial,sans-serif" font-size="15.5">setting_key : VARCHAR(100)</text>
+<text x="3245" y="1626" text-anchor="end" font-family="Arial,sans-serif" font-size="13" font-weight="700">[PK]</text>
+<text x="2531" y="1649" font-family="Arial,sans-serif" font-size="15.5">setting_value : VARCHAR(500)</text>
+<text x="2531" y="1672" font-family="Arial,sans-serif" font-size="15.5">updated_at : TIMESTAMP</text>
+<!-- Dashed logical polymorphic links; these are not SQL foreign keys. -->
+<path d="M 1690 1190 L 1610 1190" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="9 7"/>
+<path d="M 1710 1328 L 1710 1420 L 410 1420 L 410 1397" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="9 7"/>
+<path d="M 2415 1328 L 2415 1500 L 410 1500 L 410 1565" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="9 7"/>
+<path d="M 1080 892 L 1080 950 L 2475 950 L 2475 1190 L 2435 1190" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="9 7"/>
+<path d="M 1900 300 L 3280 300 L 3280 995 L 2280 995 L 2280 1040" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="9 7"/>
+<rect x="2580" y="974" width="440" height="25" fill="#fff"/><text x="2590" y="992" font-family="Arial,sans-serif" font-size="14">Admin manages pathways (logical; via activity_logs)</text>
+<circle cx="1710" cy="1341" r="5" fill="#fff" stroke="#111" stroke-width="2"/><line x1="1702" y1="1353" x2="1718" y2="1353" stroke="#111" stroke-width="2"/>
+<circle cx="410" cy="1415" r="5" fill="#fff" stroke="#111" stroke-width="2"/><line x1="410" y1="1406" x2="402" y2="1398" stroke="#111" stroke-width="2"/><line x1="410" y1="1406" x2="410" y2="1398" stroke="#111" stroke-width="2"/><line x1="410" y1="1406" x2="418" y2="1398" stroke="#111" stroke-width="2"/>
+<circle cx="2415" cy="1341" r="5" fill="#fff" stroke="#111" stroke-width="2"/><line x1="2407" y1="1353" x2="2423" y2="1353" stroke="#111" stroke-width="2"/>
+<circle cx="410" cy="1535" r="5" fill="#fff" stroke="#111" stroke-width="2"/><line x1="410" y1="1545" x2="402" y2="1557" stroke="#111" stroke-width="2"/><line x1="410" y1="1545" x2="410" y2="1557" stroke="#111" stroke-width="2"/><line x1="410" y1="1545" x2="418" y2="1557" stroke="#111" stroke-width="2"/>
+<circle cx="2475" cy="1190" r="5" fill="#fff" stroke="#111" stroke-width="2"/><line x1="2455" y1="1182" x2="2455" y2="1198" stroke="#111" stroke-width="2"/>
+<rect x="40" y="1885" width="3220" height="270" fill="#f7f7f7" stroke="#111" stroke-width="1.5"/>
+<text x="60" y="1920" font-family="Arial,sans-serif" font-size="17" font-weight="700">LEGEND AND SCHEMA NOTES</text>
+<text x="60" y="1952" font-family="Arial,sans-serif" font-size="15">PK = primary key | FK = declared foreign key | UK = unique key | POLY = type-plus-ID reference without a declared FK.</text>
+<text x="60" y="1982" font-family="Arial,sans-serif" font-size="15">Crow's foot: || exactly one; O| zero or one; O&lt; zero or many. Solid = declared FK; dashed = logical link inferred from polymorphic fields or audit data, not a direct SQL FK.</text>
+<text x="60" y="2012" font-family="Arial,sans-serif" font-size="15">Dashed pathway links resolve from/to type+ID to buildings, facilities, or waypoints. Activity logs can target pathways through target_type/target_id.</text>
+<text x="60" y="2042" font-family="Arial,sans-serif" font-size="15">Admin-to-pathway link is logical and audited through USERS -> ACTIVITY_LOGS -> PATHWAYS; PATHWAYS has no created_by/updated_by user FK. Calibration has no building FK.</text>
+<text x="60" y="2072" font-family="Arial,sans-serif" font-size="15">Review: accessibility_preferences still has avoid_stairs, prefer_ramps, and accessible_entrances; align these fields with the final app.</text>
+<text x="60" y="2102" font-family="Arial,sans-serif" font-size="15">Possible improvements: normalize calibration points if adding more than three; consider DECIMAL(5,2) for percentage map coordinates.</text>
+<text x="60" y="2127" font-family="Arial,sans-serif" font-size="13">Based on supplied ucunav_db.sql definitions. Recommendations are not represented as existing tables.</text></svg>
