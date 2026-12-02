@@ -1,5 +1,6 @@
 --
 -- Table structure for table `accessibility_preferences`
+-- test
 --
 
 DROP TABLE IF EXISTS `accessibility_preferences`;
